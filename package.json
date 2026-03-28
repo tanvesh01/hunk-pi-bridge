@@ -1,0 +1,27 @@
+{
+  "name": "hunk-pi-bridge",
+  "version": "0.1.0",
+  "description": "Pi package that imports Hunk published selections and ships a hunk-review skill",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "hunk",
+    "diff",
+    "agent"
+  ],
+  "files": [
+    "extensions",
+    "skills",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/hunk-selection-bridge.ts"
+    ],
+    "skills": [
+      "./skills/hunk-review"
+    ]
+  }
+}
