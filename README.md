@@ -25,6 +25,8 @@ pi -e ./extensions/hunk-selection-bridge.ts
 
 ## Notes
 
+- Requires Hunk support for exporting selected hunks to `.hunk/pi-selection.json` (PR #73: https://github.com/modem-dev/hunk/pull/73) or an equivalent merged/released implementation.
+- As of March 30, 2026, PR #73 is still open, so you may need to run Hunk from that PR branch/commit for this bridge to work.
 - The extension deduplicates repeated payloads.
 - It validates the expected payload schema and ignores invalid content.
 - It does not require MCP.
